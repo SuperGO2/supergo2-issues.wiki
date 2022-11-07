@@ -146,19 +146,19 @@ For this table we took the original prices and almost doubled them, so you get a
 We are going to have 2 great memberships in the game, the VIP and the MVP. Memberships will have certain benefits:
  
  - 🔹 **VIP** `(Price = 900 MP)`
- -- Exclusive Role and Color in Discord
- -- Exclusive Planet Avatars
- -- Exclusive VIP prefix in the game chats
- -- Daily Rewards (30 times): 10 MP & 30 Vouchers `(Total: 300 MP & 900 Vouchers)`
- -- Weekly Rewards (4 times): Super Commander Card x1 & Lifeboat I x1 `(Total: Super Commander Card x4 & Lifeboat I x4)`
+   - Exclusive Role and Color in Discord
+   - Exclusive Planet Avatars
+   - Exclusive VIP prefix in the game chats
+   - Daily Rewards (30 times): 10 MP & 30 Vouchers `(Total: 300 MP & 900 Vouchers)`
+   - Weekly Rewards (4 times): Super Commander Card x1 & Lifeboat I x1 `(Total: Super Commander Card x4 & Lifeboat I x4)`
  
  - 🔸 **MVP** `(Price = 1800 MP)`
- -- Priority Support via Discord Tickets
- -- Exclusive Planet Avatars
- -- Exclusive Role and Color in Discord
- -- Exclusive MVP prefix in the game chats
- -- Daily Rewards (30 times): 40 MP & 60 Vouchers `(Total: 1200 MP & 1800 Vouchers)`
- -- Weekly Rewards (4 times): Super Commander Card x5 & Lifeboat II x1 & MVP Chest x1 `(Total: Super Commander Card x20 & Lifeboat II x4 & MVP Chest x4)`
+   - Priority Support via Discord Tickets
+   - Exclusive Planet Avatars
+   - Exclusive Role and Color in Discord
+   - Exclusive MVP prefix in the game chats
+   - Daily Rewards (30 times): 40 MP & 60 Vouchers `(Total: 1200 MP & 1800 Vouchers)`
+   - Weekly Rewards (4 times): Super Commander Card x5 & Lifeboat II x1 & MVP Chest x1 `(Total: Super Commander Card x20 & Lifeboat II x4 & MVP Chest x4)`
 
 The days of the memberships can be extended buying it several times, also you will not be able to have two simultaneous memberships, only one at a time. If you bought VIP and want to upgrade to MVP, you can do it by paying only the difference, but the days will not be extended.
 
