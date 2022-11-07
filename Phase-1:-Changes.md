@@ -1,8 +1,6 @@
-
-
 ## A New Galaxy Awakens
 
-Hello commander! On this page you will have references to each of the changes that will be for the Beta version. Which is estimated for Monday, December 21. These changes will be the ones that will be applied in that first phase.
+Hello commander! On this page you will have references to each of the changes that will be for the Beta version. Which is estimated for **Monday, December 21**. These changes will be the ones that will be applied in that first phase. _Many things are still subject to change so this page will be constantly updated._
 
 **Content Table**
 
