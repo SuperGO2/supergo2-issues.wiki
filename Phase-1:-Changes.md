@@ -1,3 +1,4 @@
+
 ## A New Galaxy Awakens
 
 Hello commander! On this page you will have references to each of the changes that will be for the Beta version. Which is estimated for **Monday, December 21**. These changes will be the ones that will be applied in that first phase. _Many things are still subject to change so this page will be constantly updated._
@@ -112,6 +113,21 @@ The trials rewards are totally random unique reward, that means all the drops ha
 ![enter image description here](https://i.imgur.com/x4Moaxv.png)
 
 ***
+### Capricorn CI
+The constellations rewards are totally random unique reward, that means all the drops have the same chance. Also all of the drops are locked by default, except those that have "Unlocked/Unbound" in the table.
+
+![enter image description here](https://i.imgur.com/1Mesz3Z.png)
+![enter image description here](https://i.imgur.com/q2WKyWq.png)
+
+***
+### Aquarius CI
+The constellations rewards are totally random unique reward, that means all the drops have the same chance. Also all of the drops are locked by default, except those that have "Unlocked/Unbound" in the table.
+
+![enter image description here](https://i.imgur.com/vssj0do.png)
+
+![enter image description here](https://i.imgur.com/XwWAmIy.png)
+
+***
 ### Rayo Rewards
 That's right, for all those who link their Discord with the game, they will be able to claim a daily reward which will be the one they choose from the following list:
 
@@ -140,6 +156,10 @@ The following will be the MP price table in USD:
 For this table we took the original prices and almost doubled them, so you get almost double the points by default. On the other hand, price adjustments by country is something that we will do in the future, it will not be possible from day 1 since it is something that requires time and a lot of work, but without a doubt we will be working on it so that the system is as fair as possible. It is important to note that each planet you have will have its own economy, membership, items, alliance, everything will be independent, so it will work as it did in the old game.
 
 >It should also be noted that everything sold in the game can be purchased directly with virtual currency, including memberships.
+
+**Where does the money go?**
+
+![enter image description here](https://i.imgur.com/OhsbGaG.png)
 
 ***
 ### Memberships
