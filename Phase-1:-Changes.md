@@ -153,7 +153,7 @@ The following will be the MP price table in USD:
 
 ![enter image description here](https://i.imgur.com/MtxqjUh.png)
 
-For this table we took the original prices and almost doubled them, so you get almost double the points by default. On the other hand, price adjustments by country is something that we will do in the future, it will not be possible from day 1 since it is something that requires time and a lot of work, but without a doubt we will be working on it so that the system is as fair as possible. It is important to note that each planet you have will have its own economy, membership, items, alliance, everything will be independent, so it will work as it did in the old game.
+For this table we took the original prices and almost doubled them, so you get almost double the points by default. It is important to note that each planet you have will have its own economy, membership, items, alliance, everything will be independent, so it will work as it did in the old game.
 
 >It should also be noted that everything sold in the game can be purchased directly with virtual currency, including memberships.
 
